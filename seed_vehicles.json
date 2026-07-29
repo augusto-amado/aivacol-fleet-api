@@ -1,0 +1,26 @@
+[
+  {
+    "licensePlate": "BRA2E19",
+    "chassis": "9BWZZZ377VT004251",
+    "renavam": "00123456789",
+    "year": 2023,
+    "brand": "Volkswagen",
+    "model": "T-Cross"
+  },
+  {
+    "licensePlate": "ABC1D23",
+    "chassis": "9BG116GW04C400001",
+    "renavam": "00987654321",
+    "year": 2022,
+    "brand": "Chevrolet",
+    "model": "Onix"
+  },
+  {
+    "licensePlate": "FLE3T10",
+    "chassis": "93HFA6630AZ100001",
+    "renavam": "00555123456",
+    "year": 2024,
+    "brand": "Honda",
+    "model": "City"
+  }
+]
